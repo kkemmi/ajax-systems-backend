@@ -1,0 +1,4 @@
+Flask>=3.0,<4.0
+PyMySQL>=1.1,<2.0
+PyYAML>=6.0
+cryptography>=42.0   # потрібна PyMySQL для входу в MySQL 8 (caching_sha2_password)
