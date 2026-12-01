@@ -1,9 +1,6 @@
+__pycache__/
+*.py[cod]
+.idea/
+.DS_Store
 venv/
 .venv/
-__pycache__/
-*.pyc
-.idea/
-.vscode/
-.DS_Store
-# Якщо в app.yml вписаний реальний пароль, не публікуйте його на GitHub:
-# app.yml
