@@ -8,6 +8,6 @@ datasource:
   host: localhost
   port: 3306
   user: root
-  password: YOUR_PASSWORD      # <-- впишіть свій пароль від MySQL
-  database: ajax_systems_lab2  # база з лабораторної роботи №2
+  password: YOUR_PASSWORD      
+  database: ajax_systems_lab2  
   charset: utf8mb4

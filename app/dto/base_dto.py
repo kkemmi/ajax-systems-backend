@@ -11,7 +11,7 @@ from app.exceptions import ValidationError
 @dataclass(frozen=True)
 class Field:
     """Опис одного вхідного поля (правила валідації)."""
-    kind: str                          # int | str | float | bool | datetime | enum
+    kind: str                        
     required: bool = False
     nullable: bool = False
     min_len: Optional[int] = None

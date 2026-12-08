@@ -9,7 +9,7 @@ from app import database as db
 class BaseDao:
     TABLE = ""
     PK = ""
-    COLUMNS = ()          # стовпці, які можна вставляти/оновлювати (без PK)
+    COLUMNS = ()          
 
     # ---------- читання ----------
     def find_all(self, filters=None):
